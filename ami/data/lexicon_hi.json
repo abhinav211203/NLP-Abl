@@ -1,0 +1,929 @@
+{
+ "language": "hi",
+ "entries": [
+  {
+   "forms": [
+    "कबीर",
+    "कबीरदास"
+   ],
+   "type": "PERSON",
+   "meaning": "संत कवि",
+   "en": "Kabir – 15th-century saint poet"
+  },
+  {
+   "forms": [
+    "तुलसीदास"
+   ],
+   "type": "PERSON",
+   "meaning": "रामचरितमानस के कवि",
+   "en": "Tulsidas – poet of the Ramcharitmanas"
+  },
+  {
+   "forms": [
+    "सूरदास"
+   ],
+   "type": "PERSON",
+   "meaning": "कृष्ण भक्त कवि",
+   "en": "Surdas – poet devoted to Krishna"
+  },
+  {
+   "forms": [
+    "रहीम"
+   ],
+   "type": "PERSON",
+   "meaning": "दोहों के कवि",
+   "en": "Rahim – poet of dohas at Akbar's court"
+  },
+  {
+   "forms": [
+    "मीराबाई",
+    "मीरा"
+   ],
+   "type": "PERSON",
+   "meaning": "कृष्ण भक्त कवयित्री",
+   "en": "Mirabai – poet devoted to Krishna"
+  },
+  {
+   "forms": [
+    "विद्यापति",
+    "बिद्यापति"
+   ],
+   "type": "PERSON",
+   "meaning": "मैथिली के महान कवि",
+   "en": "Vidyapati – great Maithili poet"
+  },
+  {
+   "forms": [
+    "ज्योतिरीश्वर"
+   ],
+   "type": "PERSON",
+   "meaning": "वर्णरत्नाकर के लेखक",
+   "en": "Jyotirishwar – Maithili author of the Varna Ratnakara"
+  },
+  {
+   "forms": [
+    "भिखारी ठाकुर"
+   ],
+   "type": "PERSON",
+   "meaning": "भोजपुरी के नाटककार",
+   "en": "Bhikhari Thakur – Bhojpuri playwright"
+  },
+  {
+   "forms": [
+    "महेंदर मिसिर",
+    "महेन्द्र मिश्र"
+   ],
+   "type": "PERSON",
+   "meaning": "भोजपुरी के गीतकार",
+   "en": "Mahendar Misir – Bhojpuri songwriter"
+  },
+  {
+   "forms": [
+    "घाघ"
+   ],
+   "type": "PERSON",
+   "meaning": "खेती और मौसम की कहावतों के कवि",
+   "en": "Ghagh – folk poet of farming and weather sayings"
+  },
+  {
+   "forms": [
+    "कुँवर सिंह",
+    "कुंवर सिंह"
+   ],
+   "type": "PERSON",
+   "meaning": "1857 के विद्रोह के नेता",
+   "en": "Kunwar Singh – leader of the 1857 revolt in Bihar"
+  },
+  {
+   "forms": [
+    "मंगल पांडे",
+    "मंगल पाण्डेय"
+   ],
+   "type": "PERSON",
+   "meaning": "1857 के विद्रोह के सिपाही",
+   "en": "Mangal Pandey – soldier of the 1857 revolt"
+  },
+  {
+   "forms": [
+    "शेरशाह"
+   ],
+   "type": "PERSON",
+   "meaning": "सूर वंश के शासक",
+   "en": "Sher Shah – Sur ruler buried at Sasaram"
+  },
+  {
+   "forms": [
+    "अकबर"
+   ],
+   "type": "PERSON",
+   "meaning": "मुगल बादशाह",
+   "en": "Akbar – Mughal emperor"
+  },
+  {
+   "forms": [
+    "अशोक",
+    "असोक"
+   ],
+   "type": "PERSON",
+   "meaning": "मौर्य सम्राट",
+   "en": "Ashoka – Maurya emperor"
+  },
+  {
+   "forms": [
+    "चंद्रगुप्त",
+    "चन्द्रगुप्त"
+   ],
+   "type": "PERSON",
+   "meaning": "प्राचीन सम्राट",
+   "en": "Chandragupta – ancient Indian emperor"
+  },
+  {
+   "forms": [
+    "बुद्ध"
+   ],
+   "type": "PERSON",
+   "meaning": "बौद्ध धर्म के संस्थापक",
+   "en": "Buddha – founder of Buddhism"
+  },
+  {
+   "forms": [
+    "महावीर"
+   ],
+   "type": "PERSON",
+   "meaning": "जैन तीर्थंकर",
+   "en": "Mahavira – Jain teacher"
+  },
+  {
+   "forms": [
+    "चरक"
+   ],
+   "type": "PERSON",
+   "meaning": "आयुर्वेद के आचार्य",
+   "en": "Charaka – teacher of Ayurveda"
+  },
+  {
+   "forms": [
+    "सुश्रुत"
+   ],
+   "type": "PERSON",
+   "meaning": "शल्य चिकित्सा के आचार्य",
+   "en": "Sushruta – teacher of surgery"
+  },
+  {
+   "forms": [
+    "आर्यभट",
+    "आर्यभट्ट"
+   ],
+   "type": "PERSON",
+   "meaning": "गणितज्ञ और खगोलशास्त्री",
+   "en": "Aryabhata – mathematician and astronomer"
+  },
+  {
+   "forms": [
+    "वराहमिहिर"
+   ],
+   "type": "PERSON",
+   "meaning": "ज्योतिष के आचार्य",
+   "en": "Varahamihira – astronomer and astrologer"
+  },
+  {
+   "forms": [
+    "जनक"
+   ],
+   "type": "PERSON",
+   "meaning": "मिथिला के राजा, सीता के पिता",
+   "en": "Janaka – king of Mithila, father of Sita"
+  },
+  {
+   "forms": [
+    "आरा"
+   ],
+   "type": "PLACE",
+   "meaning": "भोजपुर का नगर",
+   "en": "Ara (Arrah) – town in Bhojpur, Bihar"
+  },
+  {
+   "forms": [
+    "छपरा"
+   ],
+   "type": "PLACE",
+   "meaning": "सारण का नगर",
+   "en": "Chhapra – town in Saran, Bihar"
+  },
+  {
+   "forms": [
+    "बलिया"
+   ],
+   "type": "PLACE",
+   "meaning": "उत्तर प्रदेश का नगर",
+   "en": "Ballia – town in Uttar Pradesh"
+  },
+  {
+   "forms": [
+    "सासाराम"
+   ],
+   "type": "PLACE",
+   "meaning": "शेरशाह के मकबरे का नगर",
+   "en": "Sasaram – town with Sher Shah's tomb"
+  },
+  {
+   "forms": [
+    "जगदीशपुर",
+    "जगदीसपुर"
+   ],
+   "type": "PLACE",
+   "meaning": "कुँवर सिंह की रियासत",
+   "en": "Jagdishpur – seat of Kunwar Singh"
+  },
+  {
+   "forms": [
+    "भोजपुर"
+   ],
+   "type": "PLACE",
+   "meaning": "बिहार का क्षेत्र",
+   "en": "Bhojpur – region of Bihar"
+  },
+  {
+   "forms": [
+    "मिथिला"
+   ],
+   "type": "PLACE",
+   "meaning": "मैथिली भाषा का क्षेत्र",
+   "en": "Mithila – home region of Maithili"
+  },
+  {
+   "forms": [
+    "दरभंगा"
+   ],
+   "type": "PLACE",
+   "meaning": "मिथिला का नगर",
+   "en": "Darbhanga – city of Mithila"
+  },
+  {
+   "forms": [
+    "मधुबनी"
+   ],
+   "type": "PLACE",
+   "meaning": "चित्रकला के लिए प्रसिद्ध नगर",
+   "en": "Madhubani – town known for its painting"
+  },
+  {
+   "forms": [
+    "जनकपुर"
+   ],
+   "type": "PLACE",
+   "meaning": "सीता से जुड़ा नगर",
+   "en": "Janakpur – city linked with Sita"
+  },
+  {
+   "forms": [
+    "काशी",
+    "कासी",
+    "बनारस",
+    "वाराणसी"
+   ],
+   "type": "PLACE",
+   "meaning": "गंगा किनारे की पवित्र नगरी",
+   "en": "Kashi (Varanasi) – holy city on the Ganga"
+  },
+  {
+   "forms": [
+    "अयोध्या",
+    "अजोध्या"
+   ],
+   "type": "PLACE",
+   "meaning": "राम की नगरी",
+   "en": "Ayodhya – city of Rama"
+  },
+  {
+   "forms": [
+    "मथुरा"
+   ],
+   "type": "PLACE",
+   "meaning": "कृष्ण का जन्मस्थान",
+   "en": "Mathura – birthplace of Krishna"
+  },
+  {
+   "forms": [
+    "प्रयाग"
+   ],
+   "type": "PLACE",
+   "meaning": "गंगा और यमुना का संगम",
+   "en": "Prayag – confluence of the Ganga and Yamuna"
+  },
+  {
+   "forms": [
+    "पाटलिपुत्र",
+    "पटना"
+   ],
+   "type": "PLACE",
+   "meaning": "प्राचीन राजधानी",
+   "en": "Pataliputra (Patna) – ancient capital"
+  },
+  {
+   "forms": [
+    "नालंदा",
+    "नालन्दा"
+   ],
+   "type": "PLACE",
+   "meaning": "प्राचीन विद्यापीठ",
+   "en": "Nalanda – ancient seat of learning"
+  },
+  {
+   "forms": [
+    "दिल्ली"
+   ],
+   "type": "PLACE",
+   "meaning": "राजधानी",
+   "en": "Delhi – capital city"
+  },
+  {
+   "forms": [
+    "गंगा"
+   ],
+   "type": "PLACE",
+   "meaning": "पवित्र नदी",
+   "en": "Ganga – sacred river"
+  },
+  {
+   "forms": [
+    "सरजू",
+    "सरयू"
+   ],
+   "type": "PLACE",
+   "meaning": "अयोध्या की नदी",
+   "en": "Sarayu – river of Ayodhya"
+  },
+  {
+   "forms": [
+    "कमला"
+   ],
+   "type": "PLACE",
+   "meaning": "मिथिला की नदी",
+   "en": "Kamala – river of Mithila"
+  },
+  {
+   "forms": [
+    "मौर्य"
+   ],
+   "type": "DYNASTY",
+   "meaning": "प्राचीन राजवंश",
+   "en": "Maurya – ancient royal dynasty"
+  },
+  {
+   "forms": [
+    "गुप्तवंश"
+   ],
+   "type": "DYNASTY",
+   "meaning": "गुप्त राजाओं का वंश",
+   "en": "Gupta dynasty – ancient royal dynasty"
+  },
+  {
+   "forms": [
+    "मुगल"
+   ],
+   "type": "DYNASTY",
+   "meaning": "दिल्ली का राजवंश",
+   "en": "Mughal – dynasty of Delhi and Agra"
+  },
+  {
+   "forms": [
+    "राजपूत"
+   ],
+   "type": "DYNASTY",
+   "meaning": "योद्धा कुल",
+   "en": "Rajput – warrior clans"
+  },
+  {
+   "forms": [
+    "उज्जैनिया"
+   ],
+   "type": "DYNASTY",
+   "meaning": "भोजपुर का राजवंश",
+   "en": "Ujjainiya – Rajput clan of Bhojpur"
+  },
+  {
+   "forms": [
+    "कर्णाट"
+   ],
+   "type": "DYNASTY",
+   "meaning": "मिथिला का राजवंश",
+   "en": "Karnata – medieval dynasty of Mithila"
+  },
+  {
+   "forms": [
+    "ओइनवार"
+   ],
+   "type": "DYNASTY",
+   "meaning": "मिथिला का राजवंश",
+   "en": "Oiniwar – medieval dynasty of Mithila"
+  },
+  {
+   "forms": [
+    "शिव",
+    "सिव",
+    "महादेव"
+   ],
+   "type": "DEITY",
+   "meaning": "महादेव",
+   "en": "Shiva – the great god"
+  },
+  {
+   "forms": [
+    "विष्णु",
+    "बिसुन"
+   ],
+   "type": "DEITY",
+   "meaning": "जगत के पालक",
+   "en": "Vishnu – god who preserves the world"
+  },
+  {
+   "forms": [
+    "राम"
+   ],
+   "type": "DEITY",
+   "meaning": "अयोध्या के राजा, भगवान",
+   "en": "Rama – king of Ayodhya, worshipped as a god"
+  },
+  {
+   "forms": [
+    "सीता",
+    "जानकी"
+   ],
+   "type": "DEITY",
+   "meaning": "राम की पत्नी, जनक की पुत्री",
+   "en": "Sita – wife of Rama, daughter of Janaka"
+  },
+  {
+   "forms": [
+    "कृष्ण",
+    "किसुन"
+   ],
+   "type": "DEITY",
+   "meaning": "गीता के उपदेशक",
+   "en": "Krishna – god, teacher of the Gita"
+  },
+  {
+   "forms": [
+    "गणेश",
+    "गनेस"
+   ],
+   "type": "DEITY",
+   "meaning": "विघ्न हरने वाले देव",
+   "en": "Ganesha – remover of obstacles"
+  },
+  {
+   "forms": [
+    "सरस्वती",
+    "सरसती"
+   ],
+   "type": "DEITY",
+   "meaning": "विद्या की देवी",
+   "en": "Saraswati – goddess of learning"
+  },
+  {
+   "forms": [
+    "लक्ष्मी",
+    "लछिमी"
+   ],
+   "type": "DEITY",
+   "meaning": "धन की देवी",
+   "en": "Lakshmi – goddess of wealth"
+  },
+  {
+   "forms": [
+    "दुर्गा",
+    "भैरवि",
+    "भगवती"
+   ],
+   "type": "DEITY",
+   "meaning": "शक्ति की देवी",
+   "en": "Durga – the mother goddess"
+  },
+  {
+   "forms": [
+    "हनुमान"
+   ],
+   "type": "DEITY",
+   "meaning": "राम के भक्त",
+   "en": "Hanuman – devotee of Rama"
+  },
+  {
+   "forms": [
+    "छठी मइया",
+    "छठि मैया",
+    "छठी मैया"
+   ],
+   "type": "DEITY",
+   "meaning": "छठ पर्व की देवी",
+   "en": "Chhathi Maiya – goddess of the Chhath festival"
+  },
+  {
+   "forms": [
+    "रामचरितमानस"
+   ],
+   "type": "TEXT",
+   "meaning": "तुलसीदास का महाकाव्य",
+   "en": "Ramcharitmanas – Tulsidas's story of Rama"
+  },
+  {
+   "forms": [
+    "रामायण",
+    "रामायन"
+   ],
+   "type": "TEXT",
+   "meaning": "राम की कथा",
+   "en": "Ramayana – epic of Rama"
+  },
+  {
+   "forms": [
+    "महाभारत"
+   ],
+   "type": "TEXT",
+   "meaning": "महायुद्ध का महाकाव्य",
+   "en": "Mahabharata – epic of the great war"
+  },
+  {
+   "forms": [
+    "गीता"
+   ],
+   "type": "TEXT",
+   "meaning": "कृष्ण का उपदेश",
+   "en": "Gita – Krishna's teaching"
+  },
+  {
+   "forms": [
+    "वेद",
+    "बेद"
+   ],
+   "type": "TEXT",
+   "meaning": "सबसे प्राचीन धर्मग्रंथ",
+   "en": "Veda – the oldest sacred texts"
+  },
+  {
+   "forms": [
+    "पुराण",
+    "पुरान"
+   ],
+   "type": "TEXT",
+   "meaning": "प्राचीन कथाओं का ग्रंथ",
+   "en": "Purana – book of ancient legends"
+  },
+  {
+   "forms": [
+    "बीजक"
+   ],
+   "type": "TEXT",
+   "meaning": "कबीर की वाणी का संग्रह",
+   "en": "Bijak – collection of Kabir's verses"
+  },
+  {
+   "forms": [
+    "पदावली"
+   ],
+   "type": "TEXT",
+   "meaning": "विद्यापति के गीतों का संग्रह",
+   "en": "Padavali – songs of Vidyapati"
+  },
+  {
+   "forms": [
+    "कीर्तिलता"
+   ],
+   "type": "TEXT",
+   "meaning": "विद्यापति का काव्य",
+   "en": "Kirtilata – Vidyapati's poem on King Kirti Singh"
+  },
+  {
+   "forms": [
+    "वर्णरत्नाकर"
+   ],
+   "type": "TEXT",
+   "meaning": "मैथिली का प्राचीन गद्य ग्रंथ",
+   "en": "Varna Ratnakara – early Maithili prose work"
+  },
+  {
+   "forms": [
+    "बिदेसिया"
+   ],
+   "type": "TEXT",
+   "meaning": "भिखारी ठाकुर का नाटक",
+   "en": "Bidesiya – Bhikhari Thakur's play on migration"
+  },
+  {
+   "forms": [
+    "चरकसंहिता",
+    "चरक संहिता"
+   ],
+   "type": "TEXT",
+   "meaning": "आयुर्वेद का मुख्य ग्रंथ",
+   "en": "Charaka Samhita – main text of Ayurveda"
+  },
+  {
+   "forms": [
+    "ताम्रपत्र"
+   ],
+   "type": "TEXT",
+   "meaning": "ताँबे पर लिखा दानपत्र",
+   "en": "copper-plate grant – deed written on a copper plate"
+  },
+  {
+   "forms": [
+    "शिलालेख",
+    "सिलालेख"
+   ],
+   "type": "TEXT",
+   "meaning": "पत्थर पर खुदा लेख",
+   "en": "shilalekh – stone inscription"
+  },
+  {
+   "forms": [
+    "संवत",
+    "संवत्"
+   ],
+   "type": "ERA",
+   "meaning": "वर्ष गिनने की पद्धति",
+   "en": "Samvat – Vikram era of counting years"
+  },
+  {
+   "forms": [
+    "सन",
+    "सन्"
+   ],
+   "type": "ERA",
+   "meaning": "वर्ष",
+   "en": "san – year of the common or Fasli era"
+  },
+  {
+   "forms": [
+    "फसली"
+   ],
+   "type": "ERA",
+   "meaning": "लगान का वर्ष",
+   "en": "Fasli – harvest-based revenue year"
+  },
+  {
+   "forms": [
+    "महाराजाधिराज"
+   ],
+   "type": "TITLE",
+   "meaning": "राजाओं का राजा",
+   "en": "Maharajadhiraja – king of kings"
+  },
+  {
+   "forms": [
+    "महाराज"
+   ],
+   "type": "TITLE",
+   "meaning": "बड़ा राजा",
+   "en": "Maharaja – great king"
+  },
+  {
+   "forms": [
+    "बादशाह",
+    "बादसाह"
+   ],
+   "type": "TITLE",
+   "meaning": "सम्राट",
+   "en": "badshah – emperor"
+  },
+  {
+   "forms": [
+    "जमींदार",
+    "जमीन्दार"
+   ],
+   "type": "TITLE",
+   "meaning": "भूमि का स्वामी",
+   "en": "zamindar – landlord who collected rent"
+  },
+  {
+   "forms": [
+    "पंडित",
+    "पण्डित"
+   ],
+   "type": "TITLE",
+   "meaning": "विद्वान",
+   "en": "pandit – scholar"
+  },
+  {
+   "forms": [
+    "सूर्य",
+    "सूरज",
+    "सुरुज",
+    "सूरुज"
+   ],
+   "type": "ASTRO",
+   "meaning": "दिन का प्रकाश देने वाला",
+   "en": "the Sun"
+  },
+  {
+   "forms": [
+    "चंद्र",
+    "चंद्रमा",
+    "चाँद",
+    "चान",
+    "चन्द्रमा",
+    "चन्ना"
+   ],
+   "type": "ASTRO",
+   "meaning": "रात में चमकने वाला",
+   "en": "the Moon"
+  },
+  {
+   "forms": [
+    "मंगल",
+    "मंगर",
+    "बुध",
+    "शुक्र",
+    "सुक्कर",
+    "शनि",
+    "सनीचर"
+   ],
+   "type": "ASTRO",
+   "meaning": "नवग्रहों में एक",
+   "en": "planet – one of the nine planets"
+  },
+  {
+   "forms": [
+    "नक्षत्र",
+    "नछत्तर"
+   ],
+   "type": "ASTRO",
+   "meaning": "तारों का समूह (27)",
+   "en": "nakshatra – one of the 27 star groups"
+  },
+  {
+   "forms": [
+    "राशि",
+    "रासि"
+   ],
+   "type": "ASTRO",
+   "meaning": "आकाश के बारह भागों में एक",
+   "en": "rashi – zodiac sign"
+  },
+  {
+   "forms": [
+    "ग्रहण",
+    "गरहन"
+   ],
+   "type": "ASTRO",
+   "meaning": "सूर्य या चंद्र का ढकना",
+   "en": "eclipse – covering of the Sun or Moon"
+  },
+  {
+   "forms": [
+    "पंचांग",
+    "पतरा",
+    "पञ्चाङ्ग"
+   ],
+   "type": "ASTRO",
+   "meaning": "तिथि देखने की पोथी",
+   "en": "panchang – almanac"
+  },
+  {
+   "forms": [
+    "पूर्णिमा",
+    "पुरनमासी"
+   ],
+   "type": "ASTRO",
+   "meaning": "पूरे चाँद की रात",
+   "en": "full moon"
+  },
+  {
+   "forms": [
+    "अमावस्या",
+    "अमावस"
+   ],
+   "type": "ASTRO",
+   "meaning": "बिना चाँद की रात",
+   "en": "new moon"
+  },
+  {
+   "forms": [
+    "भेषज"
+   ],
+   "type": "ARCHAIC",
+   "meaning": "रोग मिटाने वाली वस्तु",
+   "modern": "दवा",
+   "en": "medicine"
+  },
+  {
+   "forms": [
+    "व्याधि",
+    "व्याधियों"
+   ],
+   "type": "ARCHAIC",
+   "meaning": "शरीर की पीड़ा",
+   "modern": "बीमारी",
+   "en": "disease"
+  },
+  {
+   "forms": [
+    "वैद्य"
+   ],
+   "type": "ARCHAIC",
+   "meaning": "आयुर्वेद से इलाज करने वाला",
+   "modern": "चिकित्सक",
+   "en": "traditional physician"
+  },
+  {
+   "forms": [
+    "नृप"
+   ],
+   "type": "ARCHAIC",
+   "meaning": "प्रजा का पालक",
+   "modern": "राजा",
+   "en": "king"
+  },
+  {
+   "forms": [
+    "देवालय"
+   ],
+   "type": "ARCHAIC",
+   "meaning": "देवता का घर",
+   "modern": "मंदिर",
+   "en": "temple"
+  },
+  {
+   "forms": [
+    "लगान"
+   ],
+   "type": "ARCHAIC",
+   "meaning": "भूमि पर लिया जाने वाला कर",
+   "modern": "भूमि कर",
+   "en": "land tax"
+  },
+  {
+   "forms": [
+    "उत्कीर्ण"
+   ],
+   "type": "ARCHAIC",
+   "meaning": "पत्थर या धातु पर लिखा हुआ",
+   "modern": "खुदा हुआ",
+   "en": "engraved"
+  },
+  {
+   "forms": [
+    "मोक्ष"
+   ],
+   "type": "ARCHAIC",
+   "meaning": "जन्म-मरण से छुटकारा",
+   "modern": "मुक्ति",
+   "en": "liberation"
+  },
+  {
+   "forms": [
+    "बुहारिये"
+   ],
+   "type": "ARCHAIC",
+   "meaning": "झाड़ू लगाइए",
+   "modern": "साफ कीजिए",
+   "en": "sweep clean"
+  },
+  {
+   "forms": [
+    "खीन"
+   ],
+   "type": "ARCHAIC",
+   "meaning": "दुर्बल, क्षीण",
+   "modern": "कमजोर",
+   "en": "weak, worn away"
+  },
+  {
+   "forms": [
+    "पाथर"
+   ],
+   "type": "ARCHAIC",
+   "meaning": "शिला",
+   "modern": "पत्थर",
+   "en": "stone"
+  },
+  {
+   "forms": [
+    "काल्ह"
+   ],
+   "type": "ARCHAIC",
+   "meaning": "आने वाला दिन",
+   "modern": "कल",
+   "en": "tomorrow"
+  },
+  {
+   "forms": [
+    "पंथी"
+   ],
+   "type": "ARCHAIC",
+   "meaning": "राह चलने वाला",
+   "modern": "यात्री",
+   "en": "traveller"
+  },
+  {
+   "forms": [
+    "मोहर",
+    "मोहरें"
+   ],
+   "type": "ARCHAIC",
+   "meaning": "सोने का सिक्का",
+   "modern": "सोने का सिक्का",
+   "en": "gold coin"
+  }
+ ]
+}

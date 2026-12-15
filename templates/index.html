@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ancient Manuscript Intelligence System</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Ancient Manuscript Intelligence</h1>
+    <p>Read an old page in Hindi, Bhojpuri or Maithili and see what it says.</p>
+  </div>
+  <div class="border" aria-hidden="true"></div>
+</header>
+
+<main class="wrap">
+<form method="post" enctype="multipart/form-data" action="#result" id="form">
+  <fieldset class="tabs">
+    <legend>Start with</legend>
+    {% for value, label in [('sample', 'A sample'), ('upload', 'My image'), ('text', 'Typed text')] %}
+    <label><input type="radio" name="source" value="{{ value }}" {% if form.source == value %}checked{% endif %}><span>{{ label }}</span></label>
+    {% endfor %}
+  </fieldset>
+
+  <div class="panel" data-for="sample">
+    {% for language, items in samples.items() %}
+    <div class="group">
+      <h2>{{ language }}</h2>
+      <div class="thumbs">
+        {% for file, title in items %}
+        <label class="thumb">
+          <input type="radio" name="sample" value="{{ file }}" {% if form.sample == file %}checked{% endif %}>
+          <img src="{{ url_for('sample_image', name=file) }}" alt="">
+          <span>{{ title }}</span>
+        </label>
+        {% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+
+  <div class="panel" data-for="upload">
+    <label class="field">Photo or scan of the page
+      <input type="file" name="image" accept="image/*"></label>
+    <p class="note">Clear, printed-style letters work best. Handwriting and the old Kaithi and Tirhuta scripts cannot be read.</p>
+  </div>
+
+  <div class="panel" data-for="text">
+    <label class="field">Text
+      <textarea name="text" rows="4" placeholder="संवत १९१४ में महाराज के हुकुम से गाँव के लगान माफ कइल गइल।">{{ form.text }}</textarea></label>
+  </div>
+
+  <div class="options">
+    <label class="field">Language
+      <select name="lang">
+        <option value="auto">Detect automatically</option>
+        {% for code, name in languages.items() %}
+        <option value="{{ code }}" {% if form.lang == code %}selected{% endif %}>{{ name }}</option>{% endfor %}
+      </select></label>
+    <div class="checks">
+      <label><input type="checkbox" name="en" {% if form.en %}checked{% endif %}> Full English translation</label>
+      <label><input type="checkbox" name="llm" {% if form.llm %}checked{% endif %}> Rewrite in simple words</label>
+      <p class="note">These two send the text to Google Gemini. Everything else runs on this computer.</p>
+    </div>
+    <button id="go">Analyse</button>
+  </div>
+  {% if not tess %}<p class="message">Tesseract is not installed, so images cannot be read. Typed text still works.</p>{% endif %}
+</form>
+
+<div id="result">
+{% if error %}<p class="message" role="alert">{{ error }}</p>{% endif %}
+
+{% if result %}
+{% set ex = result.explanation %}
+{% set en = result.english %}
+<div class="result">
+  <aside>
+    {% if img %}<img class="page" src="data:image/png;base64,{{ img }}" alt="The manuscript page">{% endif %}
+    <dl>
+      <dt>Language</dt><dd>{{ languages[result.lang] }}</dd>
+      {% if result.ocr %}<dt>Reading confidence</dt><dd>{{ result.ocr.confidence }}%</dd>{% endif %}
+      <dt>Topic</dt><dd>{{ result.topic.label_en }}</dd>
+    </dl>
+    <div class="bars">
+      {% for s in result.topic.scores %}
+      <div><span>{{ s.en }}</span><b>{{ '%.0f'|format(s.p * 100) }}%</b><i style="--p:{{ (s.p * 100)|round(1) }}%"></i></div>
+      {% endfor %}
+    </div>
+  </aside>
+
+  <article>
+    <section>
+      <h2>Text</h2>
+      <div class="script reading">{{ marked|safe }}</div>
+    </section>
+
+    <section>
+      <h2>{{ ex.headings.summary }} <small>Summary</small></h2>
+      {% for s in ex.summary %}<p class="script">{{ s }}</p>{% endfor %}
+      <h3>{{ ex.headings.simple }} <small>With simpler words in brackets</small></h3>
+      {% for s in ex.simplified %}<p class="script">{{ s }}</p>{% endfor %}
+      {% if ex.llm %}<h3>Rewritten by Gemini</h3><p class="script">{{ ex.llm }}</p>{% endif %}
+    </section>
+
+    <section>
+      <h2>English</h2>
+      {% for s in en.summary %}<p>{{ s }}</p>{% endfor %}
+      {% if en.translation %}
+        <h3>Full translation</h3>
+        <p class="translation">{{ en.translation }}</p>
+        <p class="note">Machine translation by Google {{ en.model }}. It can be wrong.</p>
+        {% if en.words %}<details><summary>Word-by-word meaning</summary><table>
+          {% for w in en.words %}<tr><td class="script">{{ w.word }}</td><td>{{ w.en }}</td></tr>{% endfor %}
+        </table></details>{% endif %}
+      {% elif en.error %}<p class="note">{{ en.error }}</p>{% endif %}
+    </section>
+
+    <section>
+      <h2>Names and old words</h2>
+      {% if result.entities %}
+      <div class="scroll"><table>
+        <tr><th>Word</th><th>Type</th><th>Meaning</th><th>English</th></tr>
+        {% for e in result.entities %}
+        <tr><td class="script">{{ e.text }}</td>
+            <td><span class="tag" style="--c:{{ colors[e.type] }}">{{ e.type|capitalize }}</span></td>
+            <td class="script">{{ e.meaning }}{% if e.modern %} → <b>{{ e.modern }}</b>{% endif %}</td>
+            <td>{{ e.en }}</td></tr>
+        {% endfor %}
+      </table></div>
+      {% else %}<p>No words from the dictionary were found in this text.</p>{% endif %}
+    </section>
+  </article>
+</div>
+{% endif %}
+</div>
+</main>
+<script>
+  // OCR and translation take a few seconds, so show that something is happening.
+  const go = document.getElementById("go");
+  document.getElementById("form").addEventListener("submit", () => { go.disabled = true; go.textContent = "Analysing…"; });
+  addEventListener("pageshow", () => { go.disabled = false; go.textContent = "Analyse"; });
+</script>
+</body>
+</html>

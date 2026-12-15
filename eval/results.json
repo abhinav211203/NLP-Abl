@@ -1,0 +1,448 @@
+{
+  "ocr": {
+    "rows": [
+      {
+        "sample": "bho_baid",
+        "image": "clean",
+        "none": 0.093,
+        "none_lang_ok": true,
+        "otsu": 0.116,
+        "otsu_lang_ok": true,
+        "sauvola": 0.093,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "bho_baid",
+        "image": "aged",
+        "none": 0.116,
+        "none_lang_ok": true,
+        "otsu": 0.07,
+        "otsu_lang_ok": true,
+        "sauvola": 0.093,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "bho_lagan",
+        "image": "clean",
+        "none": 0.085,
+        "none_lang_ok": false,
+        "otsu": 0.106,
+        "otsu_lang_ok": false,
+        "sauvola": 0.106,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "bho_lagan",
+        "image": "aged",
+        "none": 0.085,
+        "none_lang_ok": false,
+        "otsu": 0.17,
+        "otsu_lang_ok": false,
+        "sauvola": 0.106,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "bho_nirgun",
+        "image": "clean",
+        "none": 0.0,
+        "none_lang_ok": true,
+        "otsu": 0.018,
+        "otsu_lang_ok": true,
+        "sauvola": 0.0,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "bho_nirgun",
+        "image": "aged",
+        "none": 0.0,
+        "none_lang_ok": true,
+        "otsu": 0.054,
+        "otsu_lang_ok": true,
+        "sauvola": 0.0,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "hi_daan",
+        "image": "clean",
+        "none": 0.051,
+        "none_lang_ok": true,
+        "otsu": 0.051,
+        "otsu_lang_ok": true,
+        "sauvola": 0.051,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "hi_daan",
+        "image": "aged",
+        "none": 0.068,
+        "none_lang_ok": true,
+        "otsu": 0.068,
+        "otsu_lang_ok": true,
+        "sauvola": 0.068,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "hi_doha",
+        "image": "clean",
+        "none": 0.0,
+        "none_lang_ok": true,
+        "otsu": 0.0,
+        "otsu_lang_ok": true,
+        "sauvola": 0.019,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "hi_doha",
+        "image": "aged",
+        "none": 0.019,
+        "none_lang_ok": true,
+        "otsu": 0.0,
+        "otsu_lang_ok": true,
+        "sauvola": 0.056,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "hi_vaidya",
+        "image": "clean",
+        "none": 0.065,
+        "none_lang_ok": true,
+        "otsu": 0.065,
+        "otsu_lang_ok": true,
+        "sauvola": 0.087,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "hi_vaidya",
+        "image": "aged",
+        "none": 0.065,
+        "none_lang_ok": true,
+        "otsu": 0.087,
+        "otsu_lang_ok": true,
+        "sauvola": 0.065,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "mai_grahan",
+        "image": "clean",
+        "none": 0.038,
+        "none_lang_ok": true,
+        "otsu": 0.038,
+        "otsu_lang_ok": true,
+        "sauvola": 0.057,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "mai_grahan",
+        "image": "aged",
+        "none": 0.075,
+        "none_lang_ok": true,
+        "otsu": 0.094,
+        "otsu_lang_ok": true,
+        "sauvola": 0.038,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "mai_shilalekh",
+        "image": "clean",
+        "none": 0.043,
+        "none_lang_ok": true,
+        "otsu": 0.022,
+        "otsu_lang_ok": true,
+        "sauvola": 0.043,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "mai_shilalekh",
+        "image": "aged",
+        "none": 0.022,
+        "none_lang_ok": true,
+        "otsu": 0.065,
+        "otsu_lang_ok": true,
+        "sauvola": 0.065,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "mai_vidyapati",
+        "image": "clean",
+        "none": 0.024,
+        "none_lang_ok": true,
+        "otsu": 0.024,
+        "otsu_lang_ok": true,
+        "sauvola": 0.024,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "mai_vidyapati",
+        "image": "aged",
+        "none": 0.024,
+        "none_lang_ok": true,
+        "otsu": 0.071,
+        "otsu_lang_ok": true,
+        "sauvola": 0.048,
+        "sauvola_lang_ok": true
+      }
+    ],
+    "mean_cer_aged": {
+      "none": 0.053,
+      "otsu": 0.075,
+      "sauvola": 0.06
+    },
+    "lang_id_accuracy": 1.0
+  },
+  "langid": {
+    "corpus": {
+      "n": 120,
+      "accuracy": 0.975,
+      "wrong": [
+        {
+          "true": "bho",
+          "got": "mai",
+          "text": "बोखार में हलुक खाना खाए के चाहीं आ तुलसी के रस पिए के चाहीं।"
+        },
+        {
+          "true": "bho",
+          "got": "hi",
+          "text": "उत्तम खेती मध्यम बान, निषिद्ध चाकरी भीख निदान॥"
+        },
+        {
+          "true": "mai",
+          "got": "hi",
+          "text": "देसिल बयना सब जन मिट्ठा। तेँ तैसन जम्पओ अवहट्ठा॥"
+        }
+      ]
+    },
+    "ner_gold": {
+      "n": 21,
+      "accuracy": 1.0,
+      "wrong": []
+    },
+    "fresh": {
+      "n": 18,
+      "accuracy": 0.833,
+      "wrong": [
+        {
+          "true": "hi",
+          "got": "bho",
+          "text": "बारिश के बाद खेत हरे हो गए।"
+        },
+        {
+          "true": "bho",
+          "got": "hi",
+          "text": "काल्ह बाजार बंद रही।"
+        },
+        {
+          "true": "mai",
+          "got": "hi",
+          "text": "काल्हि बजार बन्द रहत।"
+        }
+      ]
+    }
+  },
+  "classifier": {
+    "hi": {
+      "n": 40,
+      "char_ngram_svm_accuracy": 0.65,
+      "macro_f1": 0.584,
+      "word_tfidf_nb_baseline_accuracy": 0.475,
+      "per_class_f1": {
+        "ASTRONOMY": 0.667,
+        "INSCRIPTION": 0.842,
+        "LITERATURE": 0.0,
+        "MEDICINE": 0.778,
+        "RELIGION": 0.632
+      },
+      "confusion": [
+        [
+          5,
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          3,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          7,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          6
+        ]
+      ],
+      "labels": [
+        "ASTRONOMY",
+        "INSCRIPTION",
+        "LITERATURE",
+        "MEDICINE",
+        "RELIGION"
+      ]
+    },
+    "bho": {
+      "n": 40,
+      "char_ngram_svm_accuracy": 0.7,
+      "macro_f1": 0.701,
+      "word_tfidf_nb_baseline_accuracy": 0.525,
+      "per_class_f1": {
+        "ASTRONOMY": 0.609,
+        "INSCRIPTION": 1.0,
+        "LITERATURE": 0.615,
+        "MEDICINE": 0.667,
+        "RELIGION": 0.615
+      },
+      "confusion": [
+        [
+          7,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          5,
+          1
+        ],
+        [
+          2,
+          0,
+          1,
+          1,
+          4
+        ]
+      ],
+      "labels": [
+        "ASTRONOMY",
+        "INSCRIPTION",
+        "LITERATURE",
+        "MEDICINE",
+        "RELIGION"
+      ]
+    },
+    "mai": {
+      "n": 40,
+      "char_ngram_svm_accuracy": 0.575,
+      "macro_f1": 0.558,
+      "word_tfidf_nb_baseline_accuracy": 0.475,
+      "per_class_f1": {
+        "ASTRONOMY": 0.75,
+        "INSCRIPTION": 0.778,
+        "LITERATURE": 0.308,
+        "MEDICINE": 0.706,
+        "RELIGION": 0.25
+      },
+      "confusion": [
+        [
+          6,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          7,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          2
+        ],
+        [
+          0,
+          1,
+          3,
+          2,
+          2
+        ]
+      ],
+      "labels": [
+        "ASTRONOMY",
+        "INSCRIPTION",
+        "LITERATURE",
+        "MEDICINE",
+        "RELIGION"
+      ]
+    }
+  },
+  "ner": {
+    "hi": {
+      "tp": 15,
+      "fp": 0,
+      "fn": 6,
+      "precision": 1.0,
+      "recall": 0.714,
+      "f1": 0.833
+    },
+    "bho": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 5,
+      "precision": 1.0,
+      "recall": 0.722,
+      "f1": 0.839
+    },
+    "mai": {
+      "tp": 15,
+      "fp": 0,
+      "fn": 6,
+      "precision": 1.0,
+      "recall": 0.714,
+      "f1": 0.833
+    },
+    "all": {
+      "tp": 43,
+      "fp": 0,
+      "fn": 17,
+      "precision": 1.0,
+      "recall": 0.717,
+      "f1": 0.835
+    }
+  }
+}
